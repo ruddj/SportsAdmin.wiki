@@ -1,5 +1,5 @@
 Welcome to the SportsAdmin wiki!
 
 * [[Feature List]]
-* Screen Shots
+* [[Screen Shots]]
 * [[Roadmap]]
