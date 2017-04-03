@@ -1,4 +1,4 @@
 Welcome to the SportsAdmin wiki!
 
-* Feature List
+* [[Feature List]]
 * Screen Shots
