@@ -2,4 +2,4 @@ Welcome to the SportsAdmin wiki!
 
 * [[Feature List]]
 * [[Screen Shots]]
-* [[Roadmap]]
+* [[Roadmap]] of future features
