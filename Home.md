@@ -2,5 +2,5 @@ Welcome to the SportsAdmin wiki!
 
 * [[Feature List]]
 * [[Screen Shots]]
-* [[Installation Guide|InstallationGuide]]
+* [[Installation Guide]]
 * [[Roadmap]] of future features
