@@ -1,8 +1,7 @@
 
 ![Logo](https://github.com/ruddj/SportsAdmin/blob/sa-pages/images/sports.png?raw=true)
 
-
-Congratulations on downloading the **_Sports Administrator_**. It’s easy to use and I am confident that it will make running your sports carnivals much smoother.
+Welcome to the **_Sports Administrator_**. It’s easy to use and I am confident that it will make running your sports carnivals much smoother.
 
 Just a few things to know before you install the program.
 
@@ -19,12 +18,9 @@ I hope the **_Sports Administrator_** meets your expectations. Please contact me
 
 To install the _Sports Administrator_:
 
-
-
 *   Download the latest release [ZIP file](https://github.com/ruddj/SportsAdmin/releases/latest) and extract to a folder users have modify access to.
 *   If you wish to use Sports Administrator across a network, you need to have the application run from each computer.  
     While the Carnival data can be shared on an network drive the main application needs to have a different copy for each user.
-
 
 Note:
 
@@ -36,7 +32,6 @@ A number of web template files and documents are stored in sub-folders under the
 
 
 ## Quick Start Guide
-
 
 Thanks for choosing the _Sports Administrator_ to manage your carnivals. Here is a brief quick start guide to get your carnival underway.
 
@@ -64,7 +59,7 @@ Your carnival is now ready. When competitor results start coming in push the _En
 
 The _Sports Administrator_ installation program creates a program group with (1) a _Sports Administrator_ program icon, (2) a Help icon and (3) an uninstall icon. Double click the _Sports Administrator_ program icon to launch the program.
 
-![Maintain Carnivals]https://github.com/ruddj/SportsAdmin/blob/sa-pages/images/maintain-carnivals.png?raw=true)
+![Maintain Carnivals](https://github.com/ruddj/SportsAdmin/blob/sa-pages/images/maintain-carnivals.png?raw=true)
 
 When you run the program for the first time you are presented with the _Maintain Carnivals_ dialog. Three sample carnivals for Primary Athletics and Swimming and Secondary Athletics will be displayed in the list of carnivals. You will see that the carnival has a description, directory, filename and an available flag (a carnival is available if the file in the given location exists).
 
