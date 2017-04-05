@@ -1,7 +1,10 @@
-Welcome to the SportsAdmin wiki!
+Welcome to the Sports Administrator wiki and setup guide
 
+### About Sports Administrator
 * [[Feature List]]
 * [[Screen Shots]]
+
+### Installation Guide
 * [[Installation Guide - Full|Installation Guide]]
   * [[Installation|Guide-Installation]]
   * [[Quick Start Guide|Guide-Quick Start]] 
@@ -15,4 +18,10 @@ Welcome to the SportsAdmin wiki!
   * [[Enter Results|Guide-Enter Results]] 
   * [[Generate Event Lists|Guide-Event Lists]] 
   * [[Reports and Results|Guide-Reports Statistics]] 
+
+### Manual
+* Carnival Statistics
+
+
+### Future Plans
 * [[Roadmap]] of future features
