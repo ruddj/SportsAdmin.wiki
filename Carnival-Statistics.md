@@ -10,6 +10,8 @@ Once the appropriate reports have been selected:
 
 Note that it is possible to limit the number of records outputted by some reports (marked with a "*").  Enter the number of records to display in the **Number of Records to Display** field.
 
+![Report Options](https://github.com/ruddj/SportsAdmin/blob/sa-pages/images/Reports.png?raw=true)
+
 The following reports are available:
 
 ### Overall Results (Graph / HTML)
