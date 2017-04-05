@@ -1,5 +1,5 @@
 
-![Logo](https://github.com/ruddj/SportsAdmin/blob/master/docs/Image1.gif?raw=true)
+![Logo](https://github.com/ruddj/SportsAdmin/blob/sa-pages/images/sports.png?raw=true)
 
 
 Congratulations on downloading the **_Sports Administrator_**. It’s easy to use and I am confident that it will make running your sports carnivals much smoother.
@@ -64,7 +64,7 @@ Your carnival is now ready. When competitor results start coming in push the _En
 
 The _Sports Administrator_ installation program creates a program group with (1) a _Sports Administrator_ program icon, (2) a Help icon and (3) an uninstall icon. Double click the _Sports Administrator_ program icon to launch the program.
 
-![Maintain Carnivals](https://github.com/ruddj/SportsAdmin/blob/master/docs/Image2.gif?raw=true)
+![Maintain Carnivals]https://github.com/ruddj/SportsAdmin/blob/sa-pages/images/maintain-carnivals.png?raw=true)
 
 When you run the program for the first time you are presented with the _Maintain Carnivals_ dialog. Three sample carnivals for Primary Athletics and Swimming and Secondary Athletics will be displayed in the list of carnivals. You will see that the carnival has a description, directory, filename and an available flag (a carnival is available if the file in the given location exists).
 
@@ -76,7 +76,7 @@ When you run the program for the first time you are presented with the _Maintain
 
 You are now presented with the _Sports Administrator_ Main Menu. It is from this screen that you access all the _Sports Administrator's_ features. You can also use the menu bar at the top of the screen.
 
-![](https://github.com/ruddj/SportsAdmin/blob/master/docs/Image3.gif?raw=true)
+![Welcome Page](https://github.com/ruddj/SportsAdmin/blob/sa-pages/images/welcome-screen.png?raw=true)
 
 **Setting up a carnival** from scratch is also a simple process. Once you are familiar with the program you should be able to set up a carnival from scratch in less than 15 minutes. One advantage of the _Sports Administrator_ is that once you have set up a carnival you simple copy it for subsequent years … you never have to set it up again.
 
