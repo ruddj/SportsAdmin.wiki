@@ -20,7 +20,7 @@ Welcome to the Sports Administrator wiki and setup guide
   * [[Reports and Results|Guide-Reports Statistics]] 
 
 ### Manual
-* Carnival Statistics
+* [[Carnival Statistics]]
 
 
 ### Future Plans
