@@ -1,0 +1,5 @@
+# Generate Event Lists
+
+Once you have set up your events and have the competitors enrolled in them you can generate the event or marshalling lists. Push the _Generate Event Lists_ button on the Main Menu. Select the events you are interested in on the left-hand side. Specify the age and other details in order to filter out the events that you do not want. You can double-click on any of the fields to enter an ‘*’ which acts as a wildcard. Then push the _Generate Events List_ button.
+
+Depending upon which events you chose to generate lists for, a number of reports will be generated. For example, a separate report will be generated for limited lane events, unlimited lane events, three attempts events, in the high jump events. Each of these events categories has a different report style so they are printed in separate reports.
