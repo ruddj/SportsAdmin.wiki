@@ -3,6 +3,7 @@ Welcome to the Sports Administrator wiki and setup guide
 ### About Sports Administrator
 * [[Feature List]]
 * [[Screen Shots]]
+* [[Background]]
 
 ### Installation Guide
 * [[Installation Guide - Full|Installation Guide]]
