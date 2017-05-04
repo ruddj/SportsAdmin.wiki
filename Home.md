@@ -22,6 +22,7 @@ Welcome to the Sports Administrator wiki and setup guide
 
 ### Manual
 * [[Carnival Statistics]]
+* [[Meet Manager Export]]
 
 
 ### Future Plans
