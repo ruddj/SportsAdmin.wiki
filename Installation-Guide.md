@@ -174,7 +174,6 @@ To import competitors into the database first generate a plain text file in the 
 
 ### Enter Results
 
-
 Once the events are set up you can begin to enter competitors into events. Some consideration should be given to this so as to determine what will work best for your carnival. If it is necessary to generate marshalling lists _prior_ to the carnival then it will be desirable to enter all competitors into races before the carnival begins. However it is often more convenient to simply enter the competitors and the results as they events are completed.
 
 To begin entering competitors into events or to enter results against a competitor push the _Enter Results_ button. A form showing a number of filter options on the left hand side is displayed along with the events matching the filter on the right hand side. Once the appropriate events are displayed you can edit them by either double-clicking on it or by selecting it and pushing the _Edit Selected Race_ button.
@@ -188,7 +187,6 @@ Another form is displayed showing the event details at the top of the form and a
 5. As in all forms such as this one, records can be deleted by clicking on the record selector and pushing the delete key.
 
 ### Generate Event Lists
-
 
 Once you have set up your events and have the competitors enrolled in them you can generate the event or marshalling lists. Push the _Generate Event Lists_ button on the Main Menu. Select the events you are interested in on the left-hand side. Specify the age and other details in order to filter out the events that you do not want. You can double-click on any of the fields to enter an ‘*’ which acts as a wildcard. Then push the _Generate Events List_ button.
 

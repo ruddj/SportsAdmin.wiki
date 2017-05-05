@@ -17,7 +17,7 @@ The Sports Administrator can be used to:
 * Assign extra points for cheer leading, participation etc.
 * Send the results of a carnival to a web page. This is great for students (or parents) who want to check what result was gained in a particular event. Check it out here.
 * Promote competitors from one final level into the next (say from a semi-final into a grand final).
-* Generate "carnival disks" that can be sent to participating houses / schools / clubs for competitor nomination. These disks are returned and imported into the Sports Administrator which then automatically adds the competitor into the database and into the correct events. This alone can save hours of time for organisers of sports carnivals.
+* Generate "carnival disks" that can be sent to participating houses / schools / clubs for competitor nomination. These disks are returned and imported into the Sports Administrator, which then automatically adds the competitor into the database and into the correct events. This alone can save hours of time for organisers of sports carnivals.
 * Create marshalling sheets to organise competitors and record competitor results.
 * Quickly enter competitor results for immediate processing and future reference.
 * Reuse the same carnival structure year after year. This means that setting up the carnival needs to happen only once.
@@ -28,7 +28,7 @@ Sports Administrator has the following features:
 * The software can be networked. This allows several people to enter results simultaneously. This is often necessary for large carnivals.
 * Any number of point scales can be used. This means that final places receive more points than semi-final places, which receive more points than quarter-final places and so on.
 * The Sports Administrator can automatically create event heats. This is very useful when there are dozens of heats to be entered.
-* The promotion of competitors from one final level to the next (ie. semi-final to grand-final) can be done in either a staggered or smooth manner.
+* The promotion of competitors from one final level to the next (i.e. semi-final to grand-final) can be done in either a staggered or a smooth manner.
 * Events can be numbered easily so that they appear in the correct order on reports and forms.
 * Competing houses / schools / clubs can be allocated a "competitor pool total". This can then be used to generate percentile results based on the number of competitors that the group had available to them. This is particularly useful when schools of vastly differing sizes compete against each other. It often gives a fairer indication of overall results.
 * The carnival organiser can customise the header and footer on all reports.

@@ -6,6 +6,9 @@
 ### Setup Carnival Guide
 ![Setup Carnival Guide](https://github.com/ruddj/SportsAdmin/blob/sa-pages/images/setup-carnival.png?raw=true)
 
+### Maintain Carnivals
+![Maintain Carnivals](https://github.com/ruddj/SportsAdmin/blob/sa-pages/images/maintain-carnivals.png?raw=true)
+
 ### Set up Events
 ![Set up Events](https://github.com/ruddj/SportsAdmin/blob/sa-pages/images/event-details.png?raw=true)
 
@@ -24,3 +27,6 @@
 ### Report Options
 ![Report Options](https://github.com/ruddj/SportsAdmin/blob/sa-pages/images/Reports.png?raw=true)
 
+
+### Point Scales
+![Point Scales](https://github.com/ruddj/SportsAdmin/blob/sa-pages/images/point-scales.png?raw=true)
