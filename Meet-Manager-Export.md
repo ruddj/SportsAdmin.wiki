@@ -43,10 +43,14 @@ Therefore, if one student won three different events he would have three entries
 
 ## Importing
 ### Track and Field 
+[Import Entries from a Semi-Colon Delimited File](https://www.hy-tekltd.com/User_Guides_HTML/TFMM4/index.html?importentriesfromsemicolon.htm)
+
 Meet Manager Track and Field allows you to import a list of competitors with their events as a Semi-Colon Delimited.
 This can be imported by using _File -> Import -> Semi-Colon Delimited Rosters/Entries_ 
 
 ### Swimming
+[Import Athletes from a Registration File ](https://www.hy-tekltd.com/User_Guides_HTML/SwMM3/HTML/index.html?importathletesfromreg.htm)
+
 In Swim Meet Manager:
 * Choose _File -> Import -> Registration File_. Choose the RE1 file you exported above.
 * Click **Yes** to continue import if you are happy with summary.
