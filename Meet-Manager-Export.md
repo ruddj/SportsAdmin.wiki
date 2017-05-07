@@ -30,7 +30,7 @@ You can leave this blank to skip that event (e.g. House relays).
 * **Hurdle Events:** Distance plus H, such as 80H, 400H. 
 * **Steeplechase Events:** Distance plus S, such as 2000S, 3000S. 
 * **Race Walk Events:** Distance plus W, such as 5000W, 20000W. 
-* **Field Events:** HJ High Jump, PV Pole Vault, LJ Long Jump, TJ Triple Jump, SP Shot Put, DT Discus, HT Hammer, JT Javelin, WT Weight Throw, SWT Super Weight Throw 
+* **Field Events:** HJ High Jump, PV Pole Vault, LJ Long Jump, TJ Triple Jump, SP Shot Put, DT Discus Throw, HT Hammer, JT Javelin Throw, WT Weight Throw, SWT Super Weight Throw 
 * **Combined-Events:** DEC Decathlon, HEP Heptathlon, IPENT Indoor Pentathlon, OPENT Outdoor Pentathlon, TRI Triathlon, WPENT Weight Pentathlon, BI Biathlon, TET Tetrathlon, OCT Octathlon 
 
 Codes from [Meet Manager Help](https://www.hy-tekltd.com/User_Guides_HTML/TFMM4/index.html?importentriesfromsemicolon.htm)
