@@ -36,6 +36,7 @@ You can leave this blank to skip that event (e.g. House relays).
 Codes from [Meet Manager Help](https://www.hy-tekltd.com/User_Guides_HTML/TFMM4/index.html?importentriesfromsemicolon.htm)
 
 ### Division Age Mapping (Only required for Athletics)
+![Meet Manager Division Age Mappings](https://github.com/ruddj/SportsAdmin/blob/sa-pages/images/export-meetmanagerdivisions.png?raw=true)
 For Meet Manager to import times and distances it needs to know which Division the athlete is competing in. 
 To facilitate this you need to create a mapping between the ages in your events and the divisions defined for the meet. 
 These will vary for different meets and are set by the meet organiser. 
