@@ -35,6 +35,19 @@ You can leave this blank to skip that event (e.g. House relays).
 
 Codes from [Meet Manager Help](https://www.hy-tekltd.com/User_Guides_HTML/TFMM4/index.html?importentriesfromsemicolon.htm)
 
+### Division Age Mapping (Only required for Athletics)
+For Meet Manager to import times and distances it needs to know which Division the athlete is competing in. 
+To facilitate this you need to create a mapping between the ages in your events and the divisions defined for the meet. 
+These will vary for different meets and are set by the meet organiser. 
+
+First record the Divisions for the meet you are entering.
+
+1. In _Meet Manager Track and Field_ demo edition open the Meet file that has been sent to you.
+2. Click Set-up -> Division / Region Names -> Divisions
+3. Take note of the Div# column as this is what you will need to enter for each of your age groups shown.
+4. In Sports Administrator _Utilities -> Export -> Configure Age Mapping_
+5. Enter matching numbers for Age groups and Age ranges (e.g. 14_U)
+
 
 ## Exporting
 After completing above set up you can use the Export buttons in  _Utilities -> Export_.
