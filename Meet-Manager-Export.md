@@ -49,6 +49,7 @@ First record the Divisions for the meet you are entering.
 4. In Sports Administrator _Utilities -> Export -> Configure Age Mapping_
 5. Enter matching numbers for Age groups and Age ranges (e.g. 14_U)
 
+![Meet Manager Divisions](https://github.com/ruddj/SportsAdmin/blob/sa-pages/images/export-mmtfdivisions.png?raw=true)
 
 ## Exporting
 After completing above set up you can use the Export buttons in  _Utilities -> Export_.
