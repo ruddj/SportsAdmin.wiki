@@ -2,7 +2,7 @@
 
 To install the _Sports Administrator_:
 
-*   Download the latest release [ZIP file](https://github.com/ruddj/SportsAdmin/releases/latest) and extract to a folder users have modify access to.
+*   Download the latest release [Installer file](https://github.com/ruddj/SportsAdmin/releases/latest) and run it to install. If you are not an admin you can choose to install to your user profile or an admin can install to a shared location.
 *   If you wish to use Sports Administrator across a network, you need to have the application run from each computer.  
     While the Carnival data can be shared on an network drive the main application needs to have a different copy for each user.
 
